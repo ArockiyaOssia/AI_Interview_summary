@@ -1,0 +1,14 @@
+# Secrets and local environment files
+.env
+# Python bytecode and caches
+__pycache__/
+
+# Virtual environments
+venv/
+
+# Local data folders
+JD.txt
+Transcripts/
+
+# Gradio cache
+.gradio/

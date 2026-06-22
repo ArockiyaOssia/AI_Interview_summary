@@ -1,0 +1,19 @@
+# Never bake secrets into the image
+
+# Python artefacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment — dependencies come from requirements.txt
+venv/
+
+# Local data folders (uploaded at runtime)
+JD/
+Trancripts/
+
+# Git and editor files
+.git/
+.gitignore
+*.md
